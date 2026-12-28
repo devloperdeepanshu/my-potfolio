@@ -27,9 +27,9 @@ const siteConfig = {
   },
 
   // Contact placeholders — replace with your real details
-  email: 'hello@yourdomain.com',
-  whatsappNumber: '+910000000000', // Include country code, digits + '+'
-  whatsappDisplay: '+91 XXXXX XXXXX',
+  email: 'deepanshudevloper@gmail.com',
+  whatsappNumber: '+91 8708878008', // Include country code, digits + '+'
+  whatsappDisplay: '+91 87088 78008 ',
   whatsappMessage:
     "Hi! I came across your portfolio and would like to discuss a software project.",
   location: 'India · Working Worldwide',
